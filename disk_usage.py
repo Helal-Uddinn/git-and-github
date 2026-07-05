@@ -17,6 +17,8 @@ def check_disk_usage(disk, min_absolute, min_percent):
 if not check_disk_usage("/", 2*2**30, 10):
     print("ERROR: Not enough disk space")
     return 1
+def NewFunc():
+    print("Testing")
 
 print("Everything ok")
 return 0
